@@ -10,10 +10,9 @@ Telco Customer Churn dataset (Kaggle): 7,043 customers, about 26% of whom churne
 
 ## Approach
 1. Cleaned the data (fixed `TotalCharges`, which was stored as text)
-2. Encoded categories (ordinal encoding for `Contract`, one-hot for the rest)
-3. Split into 80% train / 20% test, keeping the churn ratio equal in both
-4. Trained a baseline Logistic Regression, then compared Random Forest and Gradient Boosting
-5. Improved churn detection using class weights
+2. Split into 80% train / 20% test, keeping the churn ratio equal in both
+3. Trained a baseline Logistic Regression, then compared Random Forest and Gradient Boosting
+4. Improved churn detection using class weights
 
 ## Results (churn class, test set)
 
