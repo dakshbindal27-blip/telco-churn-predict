@@ -8,6 +8,8 @@ Losing customers is expensive. If a company can spot likely churners early, it c
 ## Data
 Telco Customer Churn dataset (Kaggle): 7,043 customers, about 26% of whom churned.
 
+**[Live demo: try the app here](https://telco-churn-predict-jr2f6unquhxrcaj2nuw9m5.streamlit.app/)**
+
 ## Approach
 1. Cleaned the data (fixed `TotalCharges`, which was stored as text)
 2. Split into 80% train / 20% test, keeping the churn ratio equal in both
